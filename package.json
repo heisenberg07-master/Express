@@ -1,0 +1,23 @@
+{
+  "name": "expressjs-tutorial",
+  "version": "0.0.1",
+  "description": "tutorial",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "day1index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.0",
+    "morgan": "^1.10.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
